@@ -30,7 +30,7 @@ function onLoad()
         position       = {buttonLeft, buttonY, buttonTop},
         width          = buttonWidth,
         height         = buttonHeight,
-        visiblitity    = buttonVisibility
+        visibility    = buttonVisibility
     })
     self.createButton({
         click_function = "onBuildProphecyDeck",
@@ -39,7 +39,7 @@ function onLoad()
         position       = {buttonLeft, buttonY, buttonTop + buttonTopOffset},
         width          = buttonWidth,
         height         = buttonHeight,
-        visiblitity    = buttonVisibility
+        visibility    = buttonVisibility
     })
     self.createButton({
         click_function = "onDealSpells",
@@ -48,7 +48,7 @@ function onLoad()
         position       = {buttonLeft, buttonY, buttonTop + (buttonTopOffset * 2)},
         width          = buttonWidth,
         height         = buttonHeight,
-        visiblitity    = buttonVisibility
+        visibility    = buttonVisibility
     })
     self.createButton({
         id             = "toggleHost",
@@ -59,7 +59,7 @@ function onLoad()
         position       = {buttonLeft, buttonY, buttonTop + (buttonTopOffset * 3)},
         width          = buttonWidth,
         height         = buttonHeight,
-        visiblitity    = buttonVisibility
+        visibility    = buttonVisibility
     })
 end
 
